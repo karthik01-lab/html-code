@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url(https://img.freepik.com/free-vector/background-realistic-abstract-technology-particle_23-2148431735.jpg?semt=ais_hybrid&w=740&q=80);
+            min-height: 100vh;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            font-family: Arial, sans-serif;
+        }
+        .parent-container {
+            margin: 5% auto 0 auto;
+            width: 35%;
+            max-width: 500px;
+            border: 1px solid white;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .parent-container h2 {
+            text-align: center;
+            color: white;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            font-family: sans-serif;
+        }
+        .form-field {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .form-field input {
+            width: 100%;
+            padding: 15px;
+            font-size: 1.2rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        .form-dropdown {
+            margin-bottom: 15px;
+        }
+        .form-dropdown select {
+            width: 100%;
+            padding: 15px;
+            font-size: 1.2rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        .parent-container button {
+            width: 100%;
+            padding: 15px;
+            font-size: 1.2rem;
+            color: white;
+            background-color: palegreen;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .parent-container button:hover {
+            background-color: #90ee90;
+        }
+        @media (max-width: 768px) {
+            .parent-container {
+                width: 90%;
+                margin-top: 10%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <form class="parent-container"action="https://www.google.com">
+        <h2>REGISTER</h2>
+        <div class="form-field">
+            <input type="text" placeholder="name"name="firstname">
+            <button>submit</button>
+        </div>
+        <div class="form-field">
+             <input type="email" placeholder="enter gmail"name="usermail">
+             <button>submit</button>
+
+        </div>
+        <div class=" form-field">
+                <input type="password" placeholder="enter password"name="password">
+                 <button>submit</button>
+        </div>
+        <div class="form-dropdown">
+    <select name="city"><br>
+        <option value="select your city"></option>
+        <option value="hyderabad">hyderabad</option>
+        <option value="vijayawada">vijayawada</option>
+        <option value="vizag">vizag</option>
+    </select>
+    <button>submit</button>
+        </div>
+    </form>
+</body>
+</html>
